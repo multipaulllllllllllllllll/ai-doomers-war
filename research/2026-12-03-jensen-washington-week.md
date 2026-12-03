@@ -1,0 +1,15 @@
+# Jensen Huang in Washington, December 1 to 3, 2026: research log
+
+## Scope
+
+This log covers the site-update research session of December 3, 2026. The working question: the site ledger stops at late November, and the Jensen in Washington week was missing. The span researched runs November 24 through December 3, 2026.
+
+Three Washington events anchor the week. On December 1, Jensen Huang sat for a transcribed, closed-door interview with the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party, answering questions for nearly 12 hours; Moolenaar's statement and the committees' five takeaways followed the same day. On December 2, general counsel Tim Teter sat for the panels for about ten hours, with both chairs confirming his account contradicted Huang's in places; Bloomberg also reported Justice Department witness subpoenas to Nvidia in the chip-smuggling probes, and Huang made a surprise GTC DC appearance the same day. On December 3, Huang testified under oath as the sole witness before Senate Banking at 10:01 a.m. ET, with the hearing continuing in midafternoon ET at the time of writing.
+
+The market arc runs in parallel: Anthropic closed below its $83 IPO price November 24, touched an all-time low of $73.85 on November 25, reclaimed the offer price in the Black Friday session November 27, rallied 15.9% to $106.45 on November 30, and surpassed its $111.50 debut opening price on December 1. Form 4 filings showed Dario and Daniela Amodei each sold 3,378,378 shares to the IPO underwriters at $83 on November 20. The Financial Times reported OpenAI's $20 billion round struggling to close, with the IPO pushed to the first half of 2027.
+
+## Verification
+
+Quotes from the Senate hearing are taken verbatim from CNBC's December 3 live blog (saved page markdown in the local web cache), including Scott's "clean-up crew or the cover-up crew," Warren's "You lied to the public and you lied to your investors," Reed's "too big to be accountable," the Vance and Trump call disclosures, Lutnick's two X posts, and Huang's prepared remarks ("Let me be clear..."). The Scott record-preservation letter is sourced to scott.senate.gov directly. The House interview and five takeaways are sourced to the chinaselectcommittee.house.gov and foreignaffairs.house.gov releases. Anthropic session closes were cross-checked between FinanceFeeds, AskTraders, Reuters via Investing.com, and Yahoo Finance; the Yahoo piece's $80.21 Wednesday close was rejected in favor of $82.79, which two independent sources confirm. The Iran satellite report (16 A800 chips, CGEarthEye, CapitalOnline, TEE-01B, Tesari) was verified against the full CNBC December 3 article text.
+
+Known open items at publication: the House interview transcript was not yet released (committees said "within days"); the Senate hearing was still in session when cards were drafted; Nvidia's quarterly report for the three months to October 25 is due Friday, December 4. No character sheets were added this session, so about-page counts are unchanged.
