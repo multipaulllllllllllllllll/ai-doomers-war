@@ -19,7 +19,7 @@
   function syncHash(){
     const target=document.getElementById(location.hash.slice(1));
     const linked=months.findIndex(p=>target && p.contains(target));
-    const i=linked>=0 ? linked : months.findIndex(p=>p.id==='month-2026-11');
+    const i=linked>=0 ? linked : months.findIndex(p=>p.id==='month-2026-12');
     select(i);
     if(i>=0) track.scrollLeft+=buttons[i].getBoundingClientRect().left-track.getBoundingClientRect().left;
     if(linked>=0) target.scrollIntoView({block:'start',behavior:'instant'});
