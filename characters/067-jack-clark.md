@@ -74,6 +74,12 @@ He is one of the seven co-founders inside Founder LLC, so he sits on the stockho
 
 This sheet does not assign Clark an ownership percentage. The hub already records that an alleged 3.7% stake was not recovered from the S-1/A cache. A secondary 3.2% Class A figure circulating in profile write-ups is omitted for the same reason. Clark does not work at Commerce.
 
+## December 15, 2026: In London
+
+Fortune reported on December 15 that Clark, speaking in London, rejected the "regulatory capture" charge, calling it "dangerous to the social contract". He named transparency, third-party pre-deployment testing and embedded auditors as [[001-anthropic|Anthropic]]'s asks for US law.
+
+**Sources:** (Fortune, Dec. 15); research/2026-12-16.md.
+
 ## See Also
 
 - [[anthropic]]

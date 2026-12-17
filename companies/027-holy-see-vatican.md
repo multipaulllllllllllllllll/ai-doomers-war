@@ -57,3 +57,9 @@ The Vatican front widened from rebuttal to institution-building. **Oct 2:** addr
 Catholic News Service via the USCCB reported [[Pope Leo XIV]]'s October 30, 2026 remarks to the International Catholic Legislators Network calling the development and use of autonomous weapons "an ethical tragedy" and "a grave concern for the Church and all humanity." Record this as a CNS / USCCB report of papal remarks, not as a new Holy See document. The encyclical remains *Magnifica Humanitas*.
 
 **Sources:** USCCB / Catholic News Service (October 30, 2026); research/2026-11-13.md.
+
+## December 15, 2026: World Day of Peace 2027 message
+
+[[055-pope-leo-xiv|Pope Leo XIV]]'s World Day of Peace 2027 message, titled "Disarming Technology, Serving Peace: Politics as Preventive Responsibility", was signed December 8 and published December 15 (vatican.va). The message warns about military AI, stating that weapons systems "including nuclear command-and-control systems, must never be left to machines that cannot understand the moral weight of life and death".
+
+**Sources:** (vatican.va); research/2026-12-16.md.

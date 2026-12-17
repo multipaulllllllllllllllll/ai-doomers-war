@@ -243,6 +243,20 @@ Channel News Asia reported that the IPO bank closed the position meant to stabil
 
 **Sources:** anthropic.com/news/anthropic-prices-initial-public-offering; anthropic.com/news/ipo-close; CNBC (November 19, 2026); Fortune (November 19, 2026); Reuters (November 19, 2026); Yahoo Finance ANT quote page (retrieved November 20, 2026); Nasdaq ANT quote page (retrieved November 20, 2026); Channel News Asia; research/2026-11-20.md.
 
+## December 13-16, 2026: Evaluators, 60 Minutes, and the METR dispute
+
+On December 15, Anthropic published principles for laws requiring embedded evaluators. The document sets out seven principles, says laws should mandate embedded third-party evaluators, and puts loss-of-control and automated AI R&D first among the priorities, with a 10^25 FLOPs threshold. The company also says it has a [[005-metr|METR]] team embedded. [Anthropic, Dec. 15](https://www.anthropic.com/news/policy-principles-embedded-evaluators).
+
+Asked by Douthat on 60 Minutes, "So you mean, Jensen Huang and Mark Zuckerberg, hypothetically--", [[001-dario-amodei|Dario Amodei]] answered: "People, people like that." The exchange records Amodei naming Huang and Zuckerberg as people who do not get AI risk (CBS transcript).
+
+City AM reported on December 16 that Anthropic refused UK MPs an unredacted [[005-metr|METR]] report (Single-source). The committee's published PDFs include a [[101-liam-byrne|Liam Byrne]] letter and a December 11 response from Pip White, which states: "the redacted material could accelerate other AI developers. This is a safety concern as well as a commercial one." The committee set a December 22 deadline and scheduled oral evidence for February 2.
+
+In London, [[067-jack-clark|Jack Clark]] rejected the "regulatory capture" charge, calling it "dangerous to the social contract", and named transparency, third-party pre-deployment testing and embedded auditors as Anthropic's asks for US law (Fortune, Dec. 15).
+
+Kevin Bass, in the New York Post, counts about $1.2 million from Anthropic employees and its PAC to 19 of the 23 senators who questioned Huang; it is a critic's analysis and single-source. The numbers in the piece do not agree with each other: the headline says $1.1 million, the piece's own count is $1,205,740 including lobbyists, and BeInCrypto counts about $481,000 to 14 senators, materially lower. His Warner figure does not match this wiki's verified $102K (NY Post, Dec. 15).
+
+**Sources:** as linked above; (CBS transcript); (City AM, Dec. 16); (Fortune, Dec. 15); (NY Post, Dec. 15); research/2026-12-16.md.
+
 ## See Also
 
 - [[jack-clark]]
@@ -251,3 +265,4 @@ Channel News Asia reported that the IPO bank closed the position meant to stabil
 - [[dario-amodei]]
 - [[daniela-amodei]]
 - [[christopher-olah]]
+- [[101-liam-byrne|Liam Byrne]]

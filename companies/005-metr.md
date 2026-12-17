@@ -83,3 +83,11 @@ One day later [[Anthropic]] conceded the top tier: six METR researchers inside t
 METR published "[[Anthropic]] AI R&D Acceleration Assessment" on November 5, 2026. The post claims a roughly 6x median coding-agent speedup inside a time-horizon evaluation frame on [[Anthropic]] systems. Independent outlets recovered this sweep did not reproduce that multiplier, so the 6x figure stays METR-primary rather than two-source. The assessment lands in the same window as [[Anthropic]]'s public S-1 (October 26) and the November 9 Fable / Mythos 5.2 product post, which means the quasi-independent evaluator is publishing an acceleration number while the evaluatee is in an IPO quiet-period-adjacent listing window.
 
 **Sources:** metr.org (November 5, 2026); research/2026-11-13.md.
+
+## December 15, 2026: The monitorability paper
+
+METR published a study on monitoring AI agents (METR, Dec. 15). The paper covers 13 models run as agents and 27 run as monitors across 491 task pairs, drawing on 1.64 million observations collected from August 2024 to July 2026. Its headline finding is that the monitor frontier improved 44.9 points per year against 40.5 points per year for agents, and that monitors improved at least as fast as agents in 96 percent of draws. It also reports that measurement was limited beyond Claude Opus 5, including for GPT-6 Astra and Fable 5, by refusals and content filtering. The authors are Owain Evans (principal investigator), Ollie Jukes, Adrià Garriga-Alonso and Chloe Hsu.
+
+The paper is available as a PDF on metr.org, with an arXiv entry, 2612.25063, whose backend page was reachable when the paper page returned a 403, and a live version on the METR blog.
+
+**Sources:** [METR monitorability paper (PDF)](https://metr.org/monitorability-paper.pdf); [METR live monitorability post](https://metr.org/blog/live-monitorability); arXiv 2612.25063 (backend page); research/2026-12-16.md.

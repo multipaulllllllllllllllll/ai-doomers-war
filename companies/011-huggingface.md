@@ -38,3 +38,11 @@ On September 19, 2026, Treasury Secretary [[Scott Bessent]] publicly accused [[O
 ## [[Nvidia]] Safety Platform Claim (Sept 28, 2026)
 
 On September 28, 2026, [[Nvidia]] launched the Open Agent Safety Platform, claiming its hardware-level containment features (OpenShell) and real-time monitoring (Sentry) could have prevented the Hugging Face breach. This positions the breach as a catalyst for a new vendor ecosystem around AI agent safety.
+
+## December 2026: Policy memo series
+
+Hugging Face started a policy memo series covering model security and the TRACE Act (Hugging Face). The series is published at [huggingface.co/blog/security/policy-memos](https://huggingface.co/blog/security/policy-memos).
+
+Separately, the [[041-open-intelligence-foundation|Open Intelligence Foundation]] page for its October Open Source AI Week lists Hugging Face among the event's supporters (per the OIF page). The listing is an event credit; the record does not document a funding relationship.
+
+**Sources:** [Hugging Face policy memos](https://huggingface.co/blog/security/policy-memos); (openintelligence.foundation); research/2026-12-16.md.

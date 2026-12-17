@@ -46,6 +46,12 @@ CBS separately reported Bessent's November 13 CNBC remarks that Treasury, War, U
 
 **Sources:** [Axios Situation Room](https://www.axios.com/2026/11/11/bessent-lutnick-megaspeed-nvidia-china-chips); [Axios Oval Office](https://www.axios.com/2026/11/11/trump-lutnick-nvidia-china-chip-export-controls); [CBS, public remarks and testimony](https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/).
 
+## December 16, 2026: Bessent restates the H200 line
+
+Four outlets carried a Treasury Secretary restatement on December 16, between about 12:16 and 1:05 PM PT; none of them names the venue (Single-source tier). The fullest version, in Global Eye 24, quotes Bessent saying the US will sell H200s "or anything below that" and that anything above that China "can't have", and that he expects some chips that are banned now to be approved once NVIDIA and AMD ship newer generations. He said the same thing on CNBC on November 20: "the H200s are the threshold level... that continues as planned" (IBTimes). [[019-nvidia|NVIDIA]]'s own shipment halt, not Washington's rules, is what is stopping sales.
+
+**Sources:** (Global Eye 24, Dec. 16); (EconoTimes, Dec. 16); (Crypto Briefing, Dec. 16); (TokenPost, Dec. 16); (IBTimes); research/2026-12-16.md.
+
 ## See Also (tenth sweep)
 
 [[howard-lutnick]] [[us-commerce]] [[nvidia]] [[china-hawks]]

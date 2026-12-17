@@ -84,3 +84,9 @@ The July incident became the primary public evidence for AI regulation. Critics 
 || Person | Role |
 ||--------|------|
 || **[[Eran Sharvan]]** | Co-founder |
+
+## December 15, 2026: $200 million raise
+
+CNBC reported on December 15 that Irregular raised $200 million at a $1.5 billion valuation. The company's stated focus is cybersecurity as AI advances, and it works with [[002-openai|OpenAI]], [[001-anthropic|Anthropic]] and [[017-google-deepmind|Google DeepMind]]. Chief executive [[102-dan-lahav|Dan Lahav]] was formerly of Pattern Labs. The round follows the $80 million raise of August 2026 recorded above.
+
+**Sources:** (CNBC, Dec. 15); research/2026-12-16.md.

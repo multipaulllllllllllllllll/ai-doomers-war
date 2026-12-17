@@ -119,6 +119,16 @@ California DOJ's November 19 subpoena asks whether chips or confidential informa
 
 **Sources:** [NVIDIA oversight](https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee); [NVIDIA earnings](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027); [CBS earnings call](https://www.cbsnews.com/news/nvidia-stops-shipping-hopper-chips-china/); [California DOJ](https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia); [Guardian, SEC reporting via WSJ](https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas); [NVIDIA reinstatement](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director).
 
+## December 15-16, 2026: Probe scope, the shipment pause, and named senior officials
+
+The New York Attorney General is investigating NVIDIA in a civil probe, the second state probe after California's. ABC News reported on December 16 that the office "issued a civil subpoena to Nvidia in November that broadly sought information about what the company's board knew about Huang's relationship with [[069-alice-huang|Alice Huang]]". The Wall Street Journal was first to report the probe on the night of December 15, per the brief, and Reuters carried it through HuffPost. [ABC News, Dec. 16](https://abc7ny.com/story/new-york-attorney-general-investigating-nvidias-jensen-huang-affair-alleged-chinese-asset-sources/20168877/).
+
+Reuters reported, in an exclusive carried by CNBC, that NVIDIA paused shipments to China of export-legal chips: the L20, the RTX Pro 5000 and 6000D, and the RTX Pro 5500. No reason was given. NVDA closed at $119.22 on Monday, December 15, down 3.6 percent, its lowest close since May 2025 (CNBC, Dec. 15). [Reuters exclusive via Euronext](https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sou).
+
+The New York Times reported that DNI [[073-jay-clayton|Jay Clayton]] connected NVIDIA's board lawyer, [[090-patrick-gibbs|Patrick Gibbs]], with Vice President JD Vance's national security adviser [[089-cliff-sims|Cliff Sims]], and that Sims reportedly told Gibbs that Huang was not a security threat. The Independent carried the report on December 16, quoting that Clayton "connected Patrick E Gibbs, a lawyer representing the chipmaker, to Vice President JD Vance's national security adviser Cliff Sims". The item is single-source (NYT). If accurate, it would put names to the "senior officials" in NVIDIA's November 23 disclosure. [The Independent, Dec. 16](https://www.independent.co.uk/news/world/americas/us-politics/trump-jensen-huang-nvidia-jay-clayton-b3103725.html).
+
+**Sources:** as linked above; research/2026-12-16.md.
+
 ## See Also
 
-[[colette-kress]] [[howard-lutnick]] [[scott-bessent]] [[brian-mast]] [[rob-bonta]] [[palmer-luckey]] [[tsmc]] [[us-commerce]] [[china-hawks]] [[donald-trump]]
+[[colette-kress]] [[howard-lutnick]] [[scott-bessent]] [[brian-mast]] [[rob-bonta]] [[palmer-luckey]] [[tsmc]] [[us-commerce]] [[china-hawks]] [[donald-trump]] [[090-patrick-gibbs|Patrick Gibbs]] [[089-cliff-sims|Cliff Sims]]

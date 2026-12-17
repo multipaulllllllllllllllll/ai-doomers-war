@@ -145,3 +145,9 @@ The strategic core maps directly onto OpenAI's September, as documented above: t
 **November 12, named defendant in halt-frontier.** Public Citizen announced a coalition filing. Reuters independently reported a suit against [[Anthropic]], Google, Meta, OpenAI, and SpaceXSI seeking to halt frontier training. OpenAI is recorded as a named defendant in that pairing. The exact complaint caption and full plaintiff list were not recovered from a complaint PDF this sweep.
 
 **Sources:** casar.house.gov (October 22 and November 6, 2026); texasattorneygeneral.gov (October 23, 2026); WSJ (October 29, 2026); Public Citizen (November 12, 2026); Reuters (November 12, 2026); research/2026-11-13.md.
+
+## December 15, 2026: Pitching a federal AI agency
+
+In an Axios exclusive, Sam Altman and Greg Brockman proposed a new federal AI agency plus an international body. Altman's Substack sets out the governing principle: "AI should advance only as fast as people can control it." The Axios account also covers the G20 at Trump National Doral and a Mar-a-Lago dinner. Bill Gates had urged a cross-agency body earlier in December, per qz.
+
+**Sources:** (Axios); (qz); research/2026-12-16.md.

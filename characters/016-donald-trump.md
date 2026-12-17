@@ -74,6 +74,14 @@ The comment track ran next to tightening, not instead of it. BIS issued a remote
 
 On November 23, NVIDIA reinstated Huang as president, CEO and a director. The board said senior U.S. government input informed its confidence that reinstatement posed no national security risk. That is the board's assessment, not a published government clearance; its independent investigation remained ongoing. **Source:** [NVIDIA, November 23](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director).
 
+## December 15-16, 2026: Defending Huang
+
+On December 15, Trump defended [[068-jensen-huang|Jensen Huang]]: "Let him go back to making his chips." (CNBC, Dec. 15). He said he discussed Huang with Xi. Only Xinhua's account has Trump telling Xi that the US would export more chips (Single-source).
+
+On the legislative track, Trump signed the December 12 funding bill without the export controls, and the NDAA carrying the chip bills failed its rule vote again on December 15, 212 to 216 (Axios). Axios's opened piece records that "Republican defectors sank a procedural vote to advance the annual defense policy bill Tuesday for the second time in as many weeks"; the tally, and the four Republicans who joined Democrats (Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz), come from ABC's same-day report. ABC notes a possible third attempt under suspension, which requires two thirds. [Axios, Dec. 15](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt).
+
+**Sources:** (CNBC, Dec. 15); [Axios, Dec. 15](https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt); research/2026-12-16.md.
+
 ## See Also
 
 [[howard-lutnick]] [[scott-bessent]] [[china-hawks]] [[nvidia]] [[us-commerce]] [[colette-kress]] [[palmer-luckey]] [[marco-rubio]]

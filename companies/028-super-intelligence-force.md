@@ -71,3 +71,9 @@ On November 5, 2026, the Department of Justice announced a Super Intelligence Ta
 The Bureau of Industry and Security issued an Interim Final Rule "addressing remote access of American super intelligence technology" (BIS, Nov. 19, 2026). That rule is a Commerce product. It is not a Super Intelligence Force action. The shared "super intelligence" vocabulary does not merge the White House SI Force, the DOJ Super Intelligence Task Force, and BIS export controls into one body. Record the rule on the Commerce and [[TSMC]] sheets; do not treat it as an SI Force mandate.
 
 **Sources:** BIS (Nov. 19, 2026); research/2026-11-20.md.
+
+## December 16, 2026: The workforce hub
+
+The Associated Press reported on December 16 that the Labor Department and the White House's Super Intelligence Force launched a workforce hub at siworkforcehub.gov, quoting that "The Labor Department and the White House's Super Intelligence Force will be working together..." The AP names [[001-anthropic|Anthropic]] and [[019-nvidia|NVIDIA]] as partners.
+
+**Sources:** (AP, Dec. 16); research/2026-12-16.md.

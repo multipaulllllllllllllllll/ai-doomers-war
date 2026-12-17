@@ -34,3 +34,11 @@ DeepMind represents the established tech giant in the AI race. It is less associ
 Public Citizen announced a coalition filing on November 12, 2026, and Reuters independently reported a suit against [[Anthropic]], Google, Meta, [[OpenAI]], and SpaceXSI seeking to halt frontier training. This sheet records Google as a named defendant in that Reuters / Public Citizen pairing. The exact complaint caption and full plaintiff list were not recovered from a complaint PDF this sweep, so this page does not treat every coalition name as a verified party.
 
 **Sources:** Public Citizen (November 12, 2026); Reuters (November 12, 2026); research/2026-11-13.md.
+
+## December 16, 2026: FTC settlement and Open Source AI Week
+
+TechCrunch and blog.google reported on December 16 that Google will pay $1 billion to settle FTC children's-privacy claims over Gemini. The settlement also lets schools switch off AI in Search. This is a privacy case, not the FTC's frontier-lab probe, and the two should not be collapsed.
+
+Separately, the [[041-open-intelligence-foundation|Open Intelligence Foundation]] page for its October Open Source AI Week lists Google DeepMind as the platinum sponsor (per the OIF page). Sponsorship is an event credit; the record does not document a funding relationship.
+
+**Sources:** (TechCrunch, Dec. 16); (blog.google); (openintelligence.foundation); research/2026-12-16.md.
