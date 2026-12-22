@@ -63,3 +63,7 @@ Leslie Mack (@lesliemack) posted on September 16 that "the Coxon resignation tim
 | **Ratio** | **~57:1** |
 
 This ratio illustrates the structural asymmetry in the information environment: the doomer message, regardless of its accuracy, reaches vastly larger audiences than the investigative audit of the same ecosystem.
+
+## December 10-21, 2026: Klingner cites Coxon; the wave reaches Congress
+
+Klingner's resignation letter, published December 10, cites Coxon first: "In solidarity with Jacob Coxon," with a link to Coxon's X post, then Alex Turner's and Sofia Liguori's. Neel Nanda, who ran Google DeepMind's mechanistic interpretability team, resigned on December 18; TNW reported his exit as following Klingner's. The same weekend, Chalamet's SNL closing plea for AI guardrails (December 19) was shared by senators including Schumer, Warren, Slotkin, Hickenlooper and Kelly on X and Gillibrand and Markey on Bluesky (The Hill), and the chip export-control package cleared the Senate by unanimous consent (December 20) and the House 331-0 (December 21). **Sources:** [whyileftgoogle.ai](https://whyileftgoogle.ai/); [TNW, Dec 18](https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr); [The Hill, Dec 21](https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/); research/2026-12-21.md.

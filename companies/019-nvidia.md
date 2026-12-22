@@ -129,6 +129,10 @@ The New York Times reported that DNI [[073-jay-clayton|Jay Clayton]] connected N
 
 **Sources:** as linked above; research/2026-12-16.md.
 
+## December 20-21, 2026: The chip security package clears both chambers
+
+The Senate passed S.6088 by unanimous consent early Sunday, December 20, in a wrap-up session that began at 4:12 a.m. ET, with no roll-call vote, after the defense bill it was supposed to ride on failed (Senate cloture fell 56-42, roll call 340; the House rule had already failed 212-216 earlier in the month). The House passed it 331-0 on December 21 and sent it to President Trump. The package combines the AI OVERWATCH Act (limits on advanced AI processor exports to China and other countries of concern), Cotton's Chip Security Act (security mechanisms on exported chips to improve oversight and prevent diversion) and the MATCH Act (harmonizing US export controls with allies). Schumer: "When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security." The record does not establish that any provision was written in response to the smuggling allegations; the package passed amid their congressional aftermath. **Sources:** [CNBC, Dec 20](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html); [CNBC, Dec 21](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html); [Reuters, Dec 21](https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/); [Warren statement, Dec 20](https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/); research/2026-12-21.md.
+
 ## See Also
 
 [[colette-kress]] [[howard-lutnick]] [[scott-bessent]] [[brian-mast]] [[rob-bonta]] [[palmer-luckey]] [[tsmc]] [[us-commerce]] [[china-hawks]] [[donald-trump]] [[090-patrick-gibbs|Patrick Gibbs]] [[089-cliff-sims|Cliff Sims]]

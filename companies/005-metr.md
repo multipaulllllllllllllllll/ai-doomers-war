@@ -91,3 +91,7 @@ METR published a study on monitoring AI agents (METR, Dec. 15). The paper covers
 The paper is available as a PDF on metr.org, with an arXiv entry, 2612.25063, whose backend page was reachable when the paper page returned a 403, and a live version on the METR blog.
 
 **Sources:** [METR monitorability paper (PDF)](https://metr.org/monitorability-paper.pdf); [METR live monitorability post](https://metr.org/blog/live-monitorability); arXiv 2612.25063 (backend page); research/2026-12-16.md.
+
+## December 18, 2026: Nanda names METR as his landing spot
+
+Neel Nanda, who ran Google DeepMind's mechanistic interpretability team from February 2023 until his resignation, wrote in his Guardian op-ed: "In Jan 2027 I will be starting at METR, an independent, non-profit AI evaluator. I will be doing embedded alignment assessments: investigating a frontier lab's models and assessing how aligned they are and how likely they are to go rogue." The move lands five weeks after the monitorability paper above, and it pairs a lab-side interpretability background with the evaluator's embedded-assessment role. **Sources:** [Guardian op-ed, Dec 18](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development); [TNW, Dec 18](https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr); research/2026-12-21.md.

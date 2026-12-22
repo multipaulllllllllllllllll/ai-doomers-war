@@ -24,6 +24,10 @@ On December 14, Warren joined [[077-jim-banks|Jim Banks]], [[093-john-kennedy|Jo
 
 **Sources:** [Senate Banking letter PDF, December 14](https://banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf); research/2026-12-16.md.
 
+## December 20-21, 2026: Warren secures the package and seconds Chalamet
+
+Warren's passage-day statement lists the provisions she "helped secure" in S.6088: the AI OVERWATCH Act, which she introduced with [[077-jim-banks|Jim Banks]] and which restricts exports of advanced AI chips to China and other countries of concern; the Chip Security Act, introduced by [[076-tom-cotton|Tom Cotton]] with Warren as cosponsor, requiring security mechanisms on exported advanced AI chips to improve oversight and prevent diversion; and the MATCH Act, introduced by [[096-pete-ricketts|Pete Ricketts]] and [[094-andy-kim|Andy Kim]] with Warren as cosponsor, harmonizing U.S. export controls with U.S. allies and partners. The Senate passed the bill by unanimous consent at 4:12 a.m. on December 20; the House passed it 331-0 on December 21. On X, Warren shared the SNL clip and wrote: "I agree with Timothée Chalamet. We need to rein in AI. I have a plan to get it done." **Sources:** [Warren statement, Dec 20](https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/); [CNBC, Dec 20](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html); [X post, Dec 21](https://x.com/SenWarren/status/2134685888957563383); research/2026-12-21.md.
+
 ## See Also
 
 [[093-john-kennedy|John Kennedy]] [[094-andy-kim|Andy Kim]]

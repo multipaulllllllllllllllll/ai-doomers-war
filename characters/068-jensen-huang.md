@@ -35,3 +35,7 @@ Reuters reported, in an exclusive carried by CNBC, that NVIDIA paused shipments 
 On December 15, [[016-donald-trump|Donald Trump]] defended Huang: "Let him go back to making his chips." (CNBC, Dec. 15).
 
 **Sources:** as linked above; research/2026-12-16.md.
+
+## December 20-21, 2026: The stop-sign bill passes
+
+Five days after Trump defended Huang at the G20 ("Let him go back to making his chips," December 15), Congress passed the chip export-control package: the Senate by unanimous consent at 4:12 a.m. on December 20 (no roll call) and the House 331-0 on December 21, sending S.6088 to Trump's desk. Schumer framed the vote as "a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security." The bill would require individual licenses for advanced AI chips sold to countries of concern and security mechanisms on exported chips; it is not yet law. **Sources:** [CNBC, Dec 20](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html); [Reuters, Dec 21](https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/); research/2026-12-21.md.
