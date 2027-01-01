@@ -55,6 +55,16 @@ December 10 testimony, the ongoing DOJ investigation, and any documented Entity 
 
 **Sources:** [CBS testimony and Bessent](https://www.cbsnews.com/news/howard-lutnick-scott-bessent-nvidia-megaspeed-testimony/); [DOJ/Commerce, November 17](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation); [Cotton letter](https://www.cotton.senate.gov/wp-content/uploads/media/doc/101325lutnickletter.pdf); [The Hill, November 20](https://thehill.com/policy/technology/6235143-senator-warned-commerce-lutnick-nvidia-chips/); [HFAC summary](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf).
 
+## December 14-17, 2026: The letter, Scharf, and the hearing
+
+On December 14, [[075-elizabeth-warren|Elizabeth Warren]], [[077-jim-banks|Jim Banks]], [[093-john-kennedy|John Kennedy]] and [[094-andy-kim|Andy Kim]] wrote to Lutnick about chip diversion. The letter refers to a March request to suspend export licenses and states: "You do not appear to have done so." It also names [[042-novagate|Novagate]] as [[033-megaspeed-international|Megaspeed International]]'s successor company. [Senate Banking letter PDF, December 14](https://banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf).
+
+Separately, Lutnick posted "This is NOT my lawyer" about a statement put out by [[098-y-david-scharf|Y. David Scharf]] (The Hill).
+
+Lutnick testifies before the [[034-senate-banking-committee|Senate Banking Committee]] on Thursday, December 17, at 6:00 AM PT in an open session (committee page).
+
+**Sources:** [Senate Banking letter PDF, December 14](https://banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf); (Senate Banking committee page); (The Hill); research/2026-12-16.md.
+
 ## See Also
 
-[[donald-trump]] [[scott-bessent]] [[marco-rubio]] [[brian-mast]] [[china-hawks]] [[us-commerce]] [[nvidia]] [[us-treasury]] [[tsmc]]
+[[donald-trump]] [[scott-bessent]] [[marco-rubio]] [[brian-mast]] [[china-hawks]] [[us-commerce]] [[nvidia]] [[us-treasury]] [[tsmc]] [[098-y-david-scharf|Y. David Scharf]] [[042-novagate|Novagate]]

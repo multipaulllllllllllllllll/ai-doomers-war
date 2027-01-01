@@ -41,3 +41,9 @@ Critics note that the regulatory moat being created would primarily benefit clos
 ## Mid-October: The Species Question and the Liberty Exchange
 
 Three posts in one week completed Sanders' escalation from policy to ontology. **The species post:** "Should human beings remain in control of planet Earth?" quoting Altman ("the first species ever to design our own descendants," "the merge has already started"), Amodei ("We don't know if the models are conscious... we're open to the idea"), Musk ("biological bootloader") and Thiel's hesitation, closing on the standing demand: immediate pause, ban ASI. **The robots post ("HUMANS FIRST"):** against Musk's framing that robots' pain matters, human pain first. **The liberty exchange:** quoting Altman's open-weights position ("We're going to, as a society, I think, have to just accept some fairly severe cyber incidents from open [AI] models, in exchange for the liberty that comes with that"), Sanders answered in a direct reply-format post: "No, Mr. Altman. We won't accept a severe AI cyberattack in exchange for 'liberty.'" The exchange matters structurally: the open-source split (hub section) now runs named-executive-versus-senator in public, in the same week the FTC decided the question of who testifies about safety is for a courtroom. **Sources:** X via dcaidecoded digest (Oct 19, 2026); X (@BernieSanders); research/2026-10-20.md.
+
+## December 10, 2026: Ban ASI Act reintroduction
+
+Crypto Briefing reported on December 10 that Sanders plans to reintroduce the Ban ASI Act in January. The original bill, S.5493 of September 23, was introduced with Representative Greg Casar and proposed a 10^25 FLOP pause plus a permanent ban on superintelligence. The reintroduction plan is a single-source chain, per the brief, so it is recorded as a plan rather than a filed bill.
+
+**Sources:** (Crypto Briefing, Dec. 10); research/2026-12-16.md.
